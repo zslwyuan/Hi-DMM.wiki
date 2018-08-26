@@ -1,4 +1,15 @@
 Welcome to the Hi-DMM wiki!
+
+The Wiki of Hi-DMM is organized as below:
+
+    1. What is Hi-DMM? Introduction to Hi-DMM
+        1a) Citation
+        1b) Characteristic of Hi-DMM
+        1c) Overview of Hi-DMM Workflow
+
+    2. How does Hi-DMM work? Implementation of Hi-DMM
+    3. How to use Hi-DMM? User manual
+
 # Hi-DMM
 ## High-Performance Dynamic Memory Management in High-Level Synthesis
 
@@ -17,7 +28,7 @@ Hi-DMM is an open-source tool, coupled with VivadoHLS, a HLS platform developed 
 **The flow of Hi-DMM handling the source code is shown below. Detailed user manual and explanation of implementation can be found in Wiki of Hi-DMM: https://github.com/zslwyuan/Hi-DMM/wiki**
 
 <img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/compilation.png" width="800"> 
-<img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/original.png" width="300"> <img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/post_HiDMM.png" width="300">
+<img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/original.png" width="350"> <img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/post_HiDMM.png" width="350">
 
 
 **Authors:**
