@@ -24,17 +24,14 @@ Hi-DMM is a comprehensive project, with its implementation covering both hardwar
            -> Interconnections and Interactions
 
     2b) Software: Source-Code-Level Transformation and Component Generation
-        -> Allocators
-           -> Basic Buddy Tree
-           -> Fast Buddy Tree Allocator
-           -> Pre-Allocation Tree Allocator
-           -> Hybrid Allocator
-           -> K-Way Tree Allocator
-        -> Other components
-           -> DMM Heaps
-           -> Interconnections and Interactions
-
-    1c) Overview of Hi-DMM Workflow
+        -> Analyzer - Compiler
+           -> DMM Behavioral Analysis
+           -> Dependency Analysis and Heap Assignment
+           -> Resource Allocation and Allocator Mapping
+        -> Source Code Transformation and Project Generation
+           -> Insertions and Replacements in Source code
+           -> Loop Transformation in Source Code
+           -> Tcl Script for Vivado Project Generation
 
 ## 3. How to use Hi-DMM? User manual
 
