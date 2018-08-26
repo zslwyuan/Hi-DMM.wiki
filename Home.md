@@ -33,6 +33,23 @@ Hi-DMM is a comprehensive project, with its implementation covering both hardwar
            -> Loop Transformation in Source Code
            -> Tcl Script for Vivado Project Generation
 
+    3b) Insight: A Guide Line for Reading the Source Code of Hi-DMM
+
 ## 3. How to use Hi-DMM? User manual
 
-## 4. FAQ ? User manual
+    3a) Setting Up Hi-DMM
+        -> LLVM, Python and Xilinx HLx
+        -> Directories in Hi-DMM Project
+        -> Rebuild Allocator IPs
+
+    3b) Handle your work with Hi-DMM
+        -> Input files for Hi-DMM
+           -> Source Code and Some Requirements for It
+           -> User Constraint Files
+        -> Runtime Information and Terminal Input
+           -> Options and Arguments
+           -> Necessary Parameters of Heaps (MAU Size, Priority and Number of Heaps)
+           -> Tcl Script for Vivado Project Generation
+        -> Final Project Generation and Test
+
+## 4. FAQ and Tutorial Video? More
