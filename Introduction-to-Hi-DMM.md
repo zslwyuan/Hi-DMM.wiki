@@ -16,7 +16,8 @@ Hi-DMM is an open-source tool, coupled with VivadoHLS, a HLS platform developed 
     
 **The flow of Hi-DMM handling the source code is shown below. Detailed user manual and explanation of implementation can be found in Wiki of Hi-DMM: https://github.com/zslwyuan/Hi-DMM/wiki**
 
-<img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/compilation.png" width="800"> <img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/original.png" width="400"> <img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/post_HiDMM.png" width="400">
+<img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/compilation.png" width="800"> 
+<img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/original.png" width="300"> <img src="https://github.com/zslwyuan/Hi-DMM/blob/master/Images/post_HiDMM.png" width="300">
 
 
 **Authors:**
