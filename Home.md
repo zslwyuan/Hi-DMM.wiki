@@ -2,7 +2,7 @@ Welcome to the Hi-DMM wiki!
 
 The Wiki of Hi-DMM is organized as below:
 
-    1. What is Hi-DMM? Introduction to Hi-DMM
+    1. What is Hi-DMM? [Introduction to Hi-DMM](https://github.com/zslwyuan/Hi-DMM/wiki/Introduction-to-Hi-DMM)
         1a) Citation
         1b) Characteristic of Hi-DMM
         1c) Overview of Hi-DMM Workflow
