@@ -10,11 +10,10 @@ Hi-DMM is designed to be coupled with VivadoHLS, an HLS platform developed by Xi
 
 3) It achieves high-performance memory allocation. The buddy-tree allocators search the allocable addresses by using bit-vector (BV) computation and maintain the information in parallel. Preallocation scheme, look-up table, and mini-heap are involved to minimize memory allocation latency.
 
-If user involves Hi-DMM in their work, please cite our paper:
+**If user involves Hi-DMM in their work, please cite our paper:**
+
 **Hi-DMM: High-Performance Dynamic Memory Management in High-Level Synthesis**
+
 **DOI (identifier) 10.1109/TCAD.2018.2857040**
 
-This work was supported by the Hong Kong Research Grants Council General Research Funds under Grant 16245116. This article was
-presented in the International Conference on Compilers, Architecture, and
-Synthesis for Embedded Systems (CASES) 2018 and appears as part of the
-ESWEEK-TCAD special issue.
+This work was supported by the Hong Kong Research Grants Council General Research Funds under Grant 16245116. This article was presented in the International Conference on Compilers, Architecture, and Synthesis for Embedded Systems (CASES) 2018 and appears as part of the ESWEEK-TCAD special issue.
