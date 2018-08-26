@@ -11,4 +11,13 @@ The Wiki of Hi-DMM is organized as below:
     1c) Overview of Hi-DMM Workflow
 
 ## 2. How does Hi-DMM work? Implementation of Hi-DMM
+
+    2a) Hardware
+        -> Allocators
+           -> Basic Buddy Tree
+
+    1b) Characteristic of Hi-DMM
+
+    1c) Overview of Hi-DMM Workflow
+
 ## 3. How to use Hi-DMM? User manual
