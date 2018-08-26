@@ -1,6 +1,6 @@
 Welcome to the Hi-DMM wiki!
 
-The Wiki of Hi-DMM is organized as below:
+Hi-DMM is a comprehensive project, with its implementation covering both hardware and software. To help user to understand Hi-DMM and use it easier, the Wiki of Hi-DMM is organized as below:
 
 ## 1. What is Hi-DMM? [Introduction to Hi-DMM](https://github.com/zslwyuan/Hi-DMM/wiki/Introduction-to-Hi-DMM)
 
@@ -12,12 +12,30 @@ The Wiki of Hi-DMM is organized as below:
 
 ## 2. How does Hi-DMM work? Implementation of Hi-DMM
 
-    2a) Hardware
+    2a) Hardware: DMM Componets
         -> Allocators
            -> Basic Buddy Tree
+           -> Fast Buddy Tree Allocator
+           -> Pre-Allocation Tree Allocator
+           -> Hybrid Allocator
+           -> K-Way Tree Allocator
+        -> Other components
+           -> DMM Heaps
+           -> Interconnections and Interactions
 
-    1b) Characteristic of Hi-DMM
+    2b) Software: Source-Code-Level Transformation and Component Generation
+        -> Allocators
+           -> Basic Buddy Tree
+           -> Fast Buddy Tree Allocator
+           -> Pre-Allocation Tree Allocator
+           -> Hybrid Allocator
+           -> K-Way Tree Allocator
+        -> Other components
+           -> DMM Heaps
+           -> Interconnections and Interactions
 
     1c) Overview of Hi-DMM Workflow
 
 ## 3. How to use Hi-DMM? User manual
+
+## 4. FAQ ? User manual
