@@ -1,6 +1,6 @@
 Welcome to the Hi-DMM wiki!
 
-Hi-DMM is a open-source tool for high-performance dynamic memory management(DMM) in high-level synthesis(HLS) 
+Hi-DMM is an open-source tool for high-performance dynamic memory management(DMM) in high-level synthesis(HLS) 
 
 Hi-DMM is designed to be coupled with VivadoHLS, an HLS platform developed by Xilinx. Hi-DMM can automatically analyze the source code of HLS module and transform it, equipping the HLS-generated accelerator with high-performance DMM allocators, which are based on buddy tree allocation scheme and its proposed variants. The highlights of Hi-DMM are as follows.
 
