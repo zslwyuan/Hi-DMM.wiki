@@ -6,7 +6,7 @@ Hi-DMM is a comprehensive project, with its implementation covering both hardwar
 
     1a) Citation
 
-    1b) Characteristic of Hi-DMM
+    1b) Characteristics of Hi-DMM
 
     1c) Overview of Hi-DMM Workflow
 
