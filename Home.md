@@ -1,3 +1,8 @@
+
+**Authors:**
+Tingyuan Liang, Jieru Zhao, Liang Feng, 
+Sharad Sinha,and Wei Zhang
+
 Welcome to the Hi-DMM wiki!
 
 Hi-DMM is a comprehensive project, with its implementation covering both hardware and software. To help user to understand Hi-DMM and use it easier, the Wiki of Hi-DMM is organized as below:
