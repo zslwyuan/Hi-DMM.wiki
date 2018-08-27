@@ -5,7 +5,7 @@ Sharad Sinha,and Wei Zhang
 
 Welcome to the Hi-DMM wiki!
 
-Hi-DMM is a comprehensive project, with its implementation covering both hardware and software. To help user to understand Hi-DMM and use it easier, the Wiki of Hi-DMM is organized as below:
+Hi-DMM is a comprehensive project developed in an academic work, with its implementation covering both hardware and software. To help user to understand Hi-DMM and use it easier, the Wiki of Hi-DMM is organized as below:
 
 ## 1. What is Hi-DMM? [Introduction to Hi-DMM](https://github.com/zslwyuan/Hi-DMM/wiki/1.-Introduction-to-Hi-DMM)
 
