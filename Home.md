@@ -56,4 +56,4 @@ Hi-DMM is a comprehensive project developed in an academic work, with its implem
            -> Tcl Script for Vivado Project Generation
         -> Final Project Generation and Test
 
-## 4. FAQ and Tutorial Video? [More](https://github.com/zslwyuan/Hi-DMM/wiki/4.-More)
+## 4. FAQ and Suggestion from Developer? [More](https://github.com/zslwyuan/Hi-DMM/wiki/4.-More)
