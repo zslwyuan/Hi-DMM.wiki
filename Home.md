@@ -31,8 +31,7 @@ Hi-DMM is a comprehensive project developed in an academic work, with its implem
     2b) Software: Source-Code-Level Transformation and Component Generation
         -> Analyzer - Compiler
            -> DMM Behavioral Analysis
-           -> Dependency Analysis and Heap Assignment
-           -> Resource Allocation and Allocator Mapping
+           -> DMM Resource  Mapping
         -> Source Code Transformation and Project Generation
            -> Insertions and Replacements in Source code
            -> Loop Transformation in Source Code
